@@ -1,0 +1,2 @@
+php artisan make:model Order -m
+php artisan make:model OrderItem -m
